@@ -89,9 +89,9 @@
   <img src="./assets/whatsapp.png"  width="5%">
  </a> -->
  
- <a href="https://www.instagram.com/_ms_daniel" target="_blank" alt="instagram to contact">
+ <!--<a href="https://www.instagram.com/_ms_daniel" target="_blank" alt="instagram to contact">
   <img  src="./assets/instagram.png"  width="5%">
- </a>
+ </a> -->
 </div>
 
 ---
